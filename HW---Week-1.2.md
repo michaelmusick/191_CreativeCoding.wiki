@@ -1,5 +1,5 @@
 ## Week 1.2
-(Due by midnight Sunday, following the week of class)
+(Due by midnight Wednesday)
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
    - Make sure you can access the Moodle Forum
