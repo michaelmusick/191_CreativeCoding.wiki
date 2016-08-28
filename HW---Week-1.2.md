@@ -1,9 +1,8 @@
-## Week 1
+## Week 1.2
 (Due by midnight Sunday, following the week of class)
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
    - Make sure you can access the Moodle Forum
-   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page and submit your homework.
 
 * DO: 
    - Create your own static screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window.
