@@ -1,6 +1,6 @@
 ## Week 1.1
-(Due before class Thursday) 
-_(Please Note: Usually HW will be due Sunday at Midnight)_
+(Due Midnight before the next class) 
+_(Please Note: Usually HW will be due Midnight)_
 
 * SET UP:
   * Make sure you can access the Moodle Forum
