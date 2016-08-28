@@ -2,7 +2,7 @@
 (Due by midnight Sunday, following the week of class)
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
-   - Sign up for the [Google Group !!! SET THIS UP MICHAEL](https://groups.google.com/) 
+   - Make sure you can access the Moodle Forum
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page and submit your homework.
 
 * DO: 
