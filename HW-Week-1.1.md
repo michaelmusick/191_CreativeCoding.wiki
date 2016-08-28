@@ -9,6 +9,7 @@ _(Please Note: Usually HW will be due Sunday at Midnight)_
   * Download a desktop client (optional)
   * Clone this repository `https://github.com/michaelmusick/MART191_CreativeCoding/`
   * Create a github pages account [`https://pages.github.com`](https://pages.github.com)
+  * Add your site address to this wiki page.
 
 
 ### Add Your Homework
