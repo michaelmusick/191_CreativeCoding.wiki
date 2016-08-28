@@ -1,4 +1,15 @@
+## Week 1.1
+(Due before class Thursday) 
+_(Please Note: Usually HW will be due Sunday at Midnight)_
+
+* SET UP:
+  * Make sure you can access the Moodle Forum
+  * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page and submit your homework.
+  * Read the [GitHub "HelloWorld"](https://guides.github.com/activities/hello-world/)
+  * Download a desktop client (optional)
+  * Clone this repository `https://github.com/michaelmusick/MART191_CreativeCoding/`
+  * Create a github pages account [`https://pages.github.com`](https://pages.github.com)
 
 
-
-   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page and submit your homework.
+### Add Your Homework
+* Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) -- any other comments
