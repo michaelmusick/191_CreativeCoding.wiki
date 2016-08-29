@@ -13,5 +13,5 @@ _(Please Note: Usually HW will be due Midnight)_
 
 
 ### Add Your Homework
-_(If it will not let you save. Wait and try again later. It most likely means someone else is actively saving/editing at that moment.)
+_(If it will not let you save. Wait and try again later. It most likely means someone else is actively saving/editing at that moment.)_
 * Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
