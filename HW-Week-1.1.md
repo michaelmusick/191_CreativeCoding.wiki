@@ -13,4 +13,4 @@ _(Please Note: Usually HW will be due Midnight)_
 
 
 ### Add Your Homework
-* Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](michael.musick@umontana.edu) -- any other comments
+* Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
