@@ -3,13 +3,20 @@
 _(Please Note: Usually HW will be due Midnight)_
 
 * SET UP:
-  * Make sure you can access the Moodle Forum
-  * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page and submit your homework.
-  * Read the [GitHub "HelloWorld"](https://guides.github.com/activities/hello-world/)
-  * Download a desktop client (optional)
-  * Clone this repository `https://github.com/michaelmusick/MART191_CreativeCoding/`
-  * Create a github pages account [`https://pages.github.com`](https://pages.github.com)
-  * Add your site address to this wiki page, as well as your umonatana email.
+    * Make sure you can access the Moodle Forum
+    * Unix
+        * [Basic Unix Commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands)
+    * Git and Github
+        * [Introduction to Git and Command Line by Steve Klise](http://sklise.com/2012/09/22/introduction-to-git/)
+        * [Git workflow for beginners](http://sklise.com/2012/10/07/git-workflow-beginner/)
+        * ["Try" Git tutorial](https://try.github.io/levels/1/challenges/1)
+        * Read the [GitHub "HelloWorld"](https://guides.github.com/activities/hello-world/)
+    * Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page and submit your homework.
+    * Download a desktop client (optional)
+    * Clone this repository `https://github.com/michaelmusick/MART191_CreativeCoding/`
+    * Create a github pages account [`https://pages.github.com`](https://pages.github.com)
+    * Add your site address to this wiki page.
+
 
 
 ### Add Your Homework
