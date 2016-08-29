@@ -9,8 +9,8 @@ _(Please Note: Usually HW will be due Midnight)_
   * Download a desktop client (optional)
   * Clone this repository `https://github.com/michaelmusick/MART191_CreativeCoding/`
   * Create a github pages account [`https://pages.github.com`](https://pages.github.com)
-  * Add your site address to this wiki page.
+  * Add your site address to this wiki page, as well as your umonatana email.
 
 
 ### Add Your Homework
-* Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) -- any other comments
+* Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](michael.musick@umontana.edu) -- any other comments
