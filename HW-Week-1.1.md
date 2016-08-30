@@ -27,3 +27,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Quinn Bruderer -- [GitHub Pages](https://quintinbruderer.gihub.io) - [quintin.bruderer@umontana.edu](mailto:quintin.bruderer@umontana.edu)
 * Ian McKay -- [GitHub Pages](https://ismckay.github.io) - [ian.mckay@umontana.edu]
 (mailto:ian.mckay@umontana.edu)
+* Jude MacDonald -- [GitHub Pages](https://supermafia.github.io) - [jude.macdonald@umontana.edu]
