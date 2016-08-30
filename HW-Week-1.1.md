@@ -25,3 +25,5 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Justin Reichert -- [GitHub Pages](https://absenteer.github.io) - [justin.reichert@umontana.edu](mailto:justin.reichert@umontana.edu)
 * Anna Hill -- [GitHub Pages](https://alouiseh.github.io) - [anna.hill@umontana.edu](mailto:anna.hill@umontana.edu)
 * Quinn Bruderer -- [GitHub Pages](https://quintinbruderer.gihub.io) - [quintin.bruderer@umontana.edu](mailto:quintin.bruderer@umontana.edu)
+* Ian McKay -- [GitHub Pages](https://ismckay.github.io) - [ian.mckay@umontana.edu]
+(mailto:ian.mckay@umontana.edu)
