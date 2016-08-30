@@ -23,3 +23,4 @@ _(Please Note: Usually HW will be due Midnight)_
 _(If it will not let you save. Wait and try again later. It most likely means someone else is actively saving/editing at that moment.)_
 * Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
 * Justin Reichert -- [GitHub Pages](https://absenteer.github.io) - [justin.reichert@umontana.edu](mailto:justin.reichert@umontana.edu)
+* Anna Hill -- [GitHub Pages](https://alouiseh.github.io) - [anna.hill@umontana.edu](mailto:anna.hill@umontana.edu)
