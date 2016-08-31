@@ -34,3 +34,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Kayla Robertson -- [GitHub Pages] (https://kaylarobertson3.github.io) - [Kayla.robertson@umontana.edu]
 * Stone Deavours -- [GitHub Pages] (https://SDeavours.github.io) - [David.Deavours@umontana.edu]
 * Emily Griffin -- [GitHub Pages] (https://egriffin2.github.io) - [emily1.griffin@umontana.edu]
+* Josh Kornish -- [GitHub Pages](https://tufaclimbing.github.io) - [joshua.kornish@umontana.edu]
