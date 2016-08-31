@@ -31,3 +31,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Katherine Ayers -- [GitHub Pages](https://ghostmoth.github.io) - [ayers.katherine@umontana.edu]
 * Abigail Beno -- [GitHub Pages](https://abbybeno.github.io) - [abigail.beno@umontana.edu]
 * Sierra Shaw -- [GitHub Pages] (https://MistaSierra.github.io) - [Sierra.Shaw@umconnect.umt.edu]
+* Kayla Robertson -- [GitHub Pages] (https://kaylarobertson3.github.io) - [Kayla.robertson@umontana.edu]
