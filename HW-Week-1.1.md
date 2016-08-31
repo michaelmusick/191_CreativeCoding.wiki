@@ -29,4 +29,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 (mailto:ian.mckay@umontana.edu)
 * Jude MacDonald -- [GitHub Pages](https://supermafia.github.io) - [jude.macdonald@umontana.edu]
 * Katherine Ayers -- [GitHub Pages](https://ghostmoth.github.io) - [ayers.katherine@umontana.edu]
-* Abigail Beno -- [GitHub Pages](https://abbybeno.github.io) - [beno.abigail@umontana.edu]
+* Abigail Beno -- [GitHub Pages](https://abbybeno.github.io) - [abigail.beno@umontana.edu]
