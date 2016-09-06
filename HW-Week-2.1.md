@@ -1,5 +1,4 @@
-## Week 1.2
-(Due by midnight Wednesday)
+## Week 2.1
 * SET UP:
    - [Download the p5.js editor](http://p5js.org/download/#editor)
    - Make sure you can access the Moodle Forum
