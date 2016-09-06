@@ -23,6 +23,8 @@
 
 * DO: 
    - Create your own static screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window.
+   - Define a variable (`var x = 60;`) that you use within your sketch. 
+   - Make sure you include comments about what your various lines of code are suppose to do.
 
 * READ / WATCH (if helpful):
    - [Uploading your sketch](https://vimeo.com/137501397)
