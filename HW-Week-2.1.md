@@ -7,7 +7,7 @@
        - You will provide a link to your p5 sketch. 
        - This will look something like [`https://michaelmusick.github.io/week1/`](https://michaelmusick.github.io/191/week1/)
        - Remember to save and make commits often. That way if something does not work, you can always go back!
-   - Also add a `documentation.md` to this same directory. 
+   - Also add a `README.md` to this same directory. 
        - You can edit this in;
            - a text editor such as [Atom](https://atom.io) or [SublimeText](https://www.sublimetext.com)
            - a markdown editor application, such as
@@ -18,7 +18,7 @@
                - [this one](https://jbt.github.io/markdown-editor/)
            - or directly on github. 
        - From github, provide a link to this file for 'documentation' below.
-       - This link should look something like [`https://github.com/michaelmusick/michaelmusick.github.io/blob/master/week1/documentation.md`](https://github.com/michaelmusick/michaelmusick.github.io/blob/master/191/week1/documentation.md)
+       - This link should look something like [`https://github.com/michaelmusick/michaelmusick.github.io/blob/master/week1/README.md`](https://github.com/michaelmusick/michaelmusick.github.io/blob/master/191/week1/README.md)
 
 * DO: 
    - Create your own static screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window.
