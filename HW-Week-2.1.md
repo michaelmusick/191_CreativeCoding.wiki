@@ -37,4 +37,4 @@
 
 ### Add Your Homework
 _(Press the edit button to the top-right of this window. Press save page below this window when done)_
-* Michael Musick -- [documentation](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/191/week1), [sketch](https://michaelmusick.github.io/191/week1/) -- any other comments
+* Michael Musick -- [documentation](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/191/HW-2-1), [sketch](michaelmusick.github.io/191/HW-2-1/) -- any other comments
