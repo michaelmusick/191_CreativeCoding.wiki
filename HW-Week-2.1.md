@@ -33,7 +33,7 @@
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](Example-Questions)
-* 
+* How long will it take me to be as cool as you, Michael Musick?  Second question: Can you adopt me?
 
 ### Add Your Homework
 _(Press the edit button to the top-right of this window. Press save page below this window when done)_
