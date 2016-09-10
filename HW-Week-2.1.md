@@ -39,4 +39,4 @@
 _(Press the edit button to the top-right of this window. Press save page below this window when done)_
 * Michael Musick -- [documentation](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/191/HW-2-1), [sketch](https://michaelmusick.github.io/191/HW-2-1/) -- any other comments
 * Haley Tatalovich -- [documentation](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-2-1), [sketch](https://haleytat.github.io/hw-2-1/) -- any other comments
-* Josh Kornish -- [documentation} (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch.js) [sketch] (https://tufaclimbing.github.io/sketch.js/)
+* Josh Kornish -- [documentation] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch.js) [sketch] (https://tufaclimbing.github.io/sketch.js/)
