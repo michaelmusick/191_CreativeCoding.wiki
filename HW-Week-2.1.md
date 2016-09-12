@@ -57,4 +57,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 
 *Abby Beno -- [documentation]() [sketch](https://abbybeno.github.io/A1_Draw/)
 
-*Justin Reichert -- [documentation]() [sketch](https://absenteer.github.io/Reichert_Week_02/)
+* Justin Reichert -- [documentation]() [sketch](https://absenteer.github.io/Reichert_Week_02/)
