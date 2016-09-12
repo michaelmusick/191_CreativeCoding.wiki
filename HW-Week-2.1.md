@@ -43,7 +43,7 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Michael Musick -- [documentation](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/191/HW-2-1), [sketch](https://michaelmusick.github.io/191/HW-2-1/) -- any other comments
 * Haley Tatalovich -- [documentation](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-2-1), [sketch](https://haleytat.github.io/hw-2-1/) -- any other comments
 * Josh Kornish -- [documentation] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch.js) [sketch] (https://tufaclimbing.github.io/sketch.js/)
-* Ian McKay -- [documentation](https://github.com/ISmckay/ISmckay.github.io/blob/master/mckay_homework_2_1/README.md), [sketch](https://ismckay.github.io/mckay_homework_2_1/)
+* Ian McKay -- [documentation](https://github.com/ISmckay/ISmckay.github.io/tree/master/mckay_homework_2_1), [sketch](https://ismckay.github.io/mckay_homework_2_1/)
 * Kayla Robertson -- [documentation](https://github.com/kaylarobertson3/kaylarobertson3.github.io/blob/master/week2/README.md), [sketch](https://kaylarobertson3.github.io/week2/)
 * Sierra Shaw -- [documentation](https://mistasierra.github.io/README.md), [Sketch] (https://mistasierra.github.io/sketch.js)-- messed up but don't know where
 * Stone Deavours -- [documentation](https://github.com/SDeavours/SDeavours.github.io/tree/master/2.1/sketch.js), [sketch](https://SDeavours.github.io/2.1/)
