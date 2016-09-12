@@ -36,6 +36,7 @@
 * How long will it take me to be as cool as you, Michael Musick?  Second question: Can you adopt me?
 * There's a Moodle forum??? Where???
 * How do you make the canvas centered and responsive?
+* I'm rather lost on everything but on how to place and size the shapes
 
 ### Add Your Homework
 _(Press the edit button to the top-right of this window. Press save page below this window when done)_
@@ -44,3 +45,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Josh Kornish -- [documentation] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch.js) [sketch] (https://tufaclimbing.github.io/sketch.js/)
 * Ian McKay -- [documentation](https://github.com/ISmckay/ISmckay.github.io/blob/master/mckay_homework_2_1/README.md), [sketch](https://ismckay.github.io/mckay_homework_2_1/)
 * Kayla Robertson -- [documentation], [sketch](https://kaylarobertson3.github.io/week2/)
+* Sierra Shaw -- [documentation](https://mistasierra.github.io/sketch.js), [README] (https://mistasierra.github.io/README.md)
