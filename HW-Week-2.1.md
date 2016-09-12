@@ -49,7 +49,7 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Stone Deavours -- [documentation](https://github.com/SDeavours/SDeavours.github.io/tree/master/2.1/sketch.js), [sketch](https://SDeavours.github.io/2.1/)
 * Emily Griffin -- [documentation](https://github.com/egriffin2/egriffin2.github.io/blob/master/HW2.1README.md), [sketch](file:///Users/Emily/Documents/191/chef/index.html)
 
-*Quinn Bruderer -- [documentation](https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw-2-1) [sketch](https://quintinbruderer.github.io)
+*Quinn Bruderer -- [documentation](https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw-2-1) [sketch](quintinbruderer.github.io/hw-2-1/sketch.js/)
 
 *Anna Hill -- [documentation](https://github.com/alouiseh/alouiseh.github.io/blob/master/README.md) [sketch](https://alouiseh.github.io/sketch.js)
 
