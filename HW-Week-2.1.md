@@ -46,4 +46,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Ian McKay -- [documentation](https://github.com/ISmckay/ISmckay.github.io/blob/master/mckay_homework_2_1/README.md), [sketch](https://ismckay.github.io/mckay_homework_2_1/)
 * Kayla Robertson -- [documentation], [sketch](https://kaylarobertson3.github.io/week2/)
 * Sierra Shaw -- [documentation](https://mistasierra.github.io/README.md), [Sketch] (https://mistasierra.github.io/sketch.js)-- messed up but don't know where
-* Stone Deavours -- [documentation](https://github.com/SDeavours/SDeavours.github.io/tree/master/2.1/sketch.js), [sketch]()
+* Stone Deavours -- [documentation](https://github.com/SDeavours/SDeavours.github.io/tree/master/2.1/sketch.js), [sketch](https://SDeavours.github.io/2.1/)
