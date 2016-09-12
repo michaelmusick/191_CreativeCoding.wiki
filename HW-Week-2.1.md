@@ -45,4 +45,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Josh Kornish -- [documentation] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch.js) [sketch] (https://tufaclimbing.github.io/sketch.js/)
 * Ian McKay -- [documentation](https://github.com/ISmckay/ISmckay.github.io/blob/master/mckay_homework_2_1/README.md), [sketch](https://ismckay.github.io/mckay_homework_2_1/)
 * Kayla Robertson -- [documentation], [sketch](https://kaylarobertson3.github.io/week2/)
-* Sierra Shaw -- [documentation](https://mistasierra.github.io/sketch.js), [README] (https://mistasierra.github.io/README.md)
+* Sierra Shaw -- [documentation](https://mistasierra.github.io/README.md), [Sketch] (https://mistasierra.github.io/sketch.js)-- messed up but don't know where
