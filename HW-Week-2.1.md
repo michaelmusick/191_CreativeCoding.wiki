@@ -53,7 +53,7 @@ _(Press the edit button to the top-right of this window. Press save page below t
 
 *Anna Hill -- [documentation](https://github.com/alouiseh/alouiseh.github.io/blob/master/README.md) [sketch](https://alouiseh.github.io/sketch.js)
 
-*Katherine Ayers -- [documentation](https://github.com/ghostmoth/ghostmoth.github.io/blob/master/README.md) [sketch](https://ghostmoth.github.io/HW-2-2/)
+*Katherine Ayers -- [documentation](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-2-2) [sketch](https://ghostmoth.github.io/HW-2-2/)
 
 *Abby Beno -- [documentation](https://github.com/abbybeno/abbybeno.github.io/tree/master/A1_Draw) [sketch](https://abbybeno.github.io/A1_Draw/)
 
