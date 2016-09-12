@@ -55,6 +55,6 @@ _(Press the edit button to the top-right of this window. Press save page below t
 
 *Katherine Ayers -- [documentation](https://github.com/ghostmoth/ghostmoth.github.io/blob/master/README.md) [sketch](https://ghostmoth.github.io/2-1)
 
-*Abby Beno -- [documentation](https://github.com/abbybeno/abbybeno.github.io/blob/master/A1_Draw/ReadMe.md) [sketch](https://abbybeno.github.io/A1_Draw/)
+*Abby Beno -- [documentation](https://github.com/abbybeno/abbybeno.github.io/tree/master/A1_Draw) [sketch](https://abbybeno.github.io/A1_Draw/)
 
 * Justin Reichert -- [documentation](absenteer.github.io/191/Reichert_Week_02/Readme.md), [sketch](https://absenteer.github.io/Reichert_Week_02/)
