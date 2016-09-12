@@ -47,5 +47,7 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Kayla Robertson -- [documentation], [sketch](https://kaylarobertson3.github.io/week2/)
 * Sierra Shaw -- [documentation](https://mistasierra.github.io/README.md), [Sketch] (https://mistasierra.github.io/sketch.js)-- messed up but don't know where
 * Stone Deavours -- [documentation](https://github.com/SDeavours/SDeavours.github.io/tree/master/2.1/sketch.js), [sketch](https://SDeavours.github.io/2.1/)
+
 *Quinn Bruderer -- [documentation](https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw-2-1) [sketch](https://quintinbruderer.github.io)
+
 *Anna Hill -- [documentation]() [sketch](https://alouiseh.github.io/sketch.js)
