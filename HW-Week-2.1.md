@@ -34,7 +34,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * How long will it take me to be as cool as you, Michael Musick?  Second question: Can you adopt me?
-* There's a Moodle forum??? Where???
+* I am not seeing the Moodle forum when I open Moodle. Is anyone else having this problem, and if so how do we access this?
 * How do you make the canvas centered and responsive?
 * I'm rather lost on everything but on how to place and size the shapes
 
