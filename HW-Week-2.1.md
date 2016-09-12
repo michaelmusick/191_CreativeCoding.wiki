@@ -52,3 +52,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 *Quinn Bruderer -- [documentation](https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw-2-1) [sketch](https://quintinbruderer.github.io)
 
 *Anna Hill -- [documentation](https://github.com/alouiseh/alouiseh.github.io/blob/master/README.md) [sketch](https://alouiseh.github.io/sketch.js)
+*Katherine Ayers -- [documentation](https://github.com/ghostmoth/ghostmoth.github.io/blob/master/README.md) [sketch](https://ghostmoth.github.io/2-1)
