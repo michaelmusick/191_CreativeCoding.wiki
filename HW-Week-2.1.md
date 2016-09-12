@@ -35,6 +35,7 @@
 ### Questions | [Examples](Example-Questions)
 * How long will it take me to be as cool as you, Michael Musick?  Second question: Can you adopt me?
 * There's a Moodle forum??? Where???
+* How do you make the canvas centered and responsive?
 
 ### Add Your Homework
 _(Press the edit button to the top-right of this window. Press save page below this window when done)_
@@ -42,3 +43,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Haley Tatalovich -- [documentation](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-2-1), [sketch](https://haleytat.github.io/hw-2-1/) -- any other comments
 * Josh Kornish -- [documentation] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch.js) [sketch] (https://tufaclimbing.github.io/sketch.js/)
 * Ian McKay -- [documentation](https://github.com/ISmckay/ISmckay.github.io/blob/master/mckay_homework_2_1/README.md), [sketch](https://ismckay.github.io/mckay_homework_2_1/)
+* Kayla Robertson -- [documentation], [sketch](https://kaylarobertson3.github.io/week2/)
