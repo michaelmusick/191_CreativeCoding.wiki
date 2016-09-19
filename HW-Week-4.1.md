@@ -24,3 +24,4 @@ Add Your Homework
 *(Press the edit button to the top-right of this window. Press save page below this window when done)*
 
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
+-	Haley Tatalovich - [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-2-2-animation) - [Sketch](HaleyTat.github.io/hw-2-2-animation/)
