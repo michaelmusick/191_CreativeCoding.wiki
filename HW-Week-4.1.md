@@ -1,0 +1,26 @@
+Week 2.1
+--------
+
+_This is due by class on Wednesday (9/21)._
+
+1.	Create a sketch that includes (all of these):
+
+	-	One element controlled by the mouse.
+	-	One element that changes over time, independently of the mouse.
+	-	One element that is different every time you run the sketch.
+
+2.	READ AND WATCH *(Optional)*:
+
+	-	These are not required, just watch if you find them helpful!
+	-	[Variation basics: setup, draw, events, mouseX, mouseY](https://vimeo.com/channels/learningp5js/138327548)
+	-	[Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
+	-	[Objects in JS](https://vimeo.com/channels/learningp5js/138327558)
+	-	[random() function](https://vimeo.com/channels/learningp5js/138327559)
+	-	[map() function](https://vimeo.com/channels/learningp5js/138331801)
+
+Add Your Homework
+-----------------
+
+*(Press the edit button to the top-right of this window. Press save page below this window when done)*
+
+-	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
