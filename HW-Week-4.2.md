@@ -1,0 +1,28 @@
+Week 4.2
+--------
+_This is due by class on Monday (9/26)._
+
+1.	Create a generative art sketch that includes (all of these):
+
+	-	A sketch that emerges over time according to;
+		-	Use of at least one continually updated/changed variable (ie. x++, y+=3, z=x+z) (aka. "variable math").
+		-	Use of at least one conditional control statement (if, for, while). (Look at the ball examples if need be.)
+	-	One GUI-like element that reacts or changes the sketch when mouseX/Y roles over it or mousePressed interacts with it.
+
+2.	READ AND WATCH *(Optional)*:
+
+	-	_These are not required, just watch if you find them helpful!_
+    * 	Videos
+        *	[Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+        * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+        * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+        * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+        * [loops](https://vimeo.com/channels/learningp5js/139013336)
+        * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
+
+Add Your Homework
+-----------------
+
+*(Press the edit button to the top-right of this window. Press save page below this window when done)*
+
+-	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
