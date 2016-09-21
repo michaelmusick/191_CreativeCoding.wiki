@@ -32,4 +32,4 @@ Add Your Homework
 - Jude MacDonald - [Here's the Blog Entry!] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Randomized%20Balls) [And here comes the Sketch!] (https://supermafia.github.io/191-p5/Randomized%20Balls/)
 - Katherine Ayers - [Blog Entry] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-4-1/stars) [Sketch] (https://ghostmoth.github.io/HW-4-1/stars/)
 -	Abby Beno- [Blog Entry](https://github.com/abbybeno/abbybeno.github.io/blob/master/HW41/Homework/README.md) - [Sketch](https://abbybeno.github.io/HW41/Homework/)
-- Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/4.1) - [Sketch](https://abbybeno.github.io/4.1/)
+- Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/4.1) - [Sketch](https://abbybeno.github.io/4.1/Homework 4.1/)
