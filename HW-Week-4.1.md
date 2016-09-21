@@ -35,3 +35,5 @@ Add Your Homework
 - Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/4.1) - [Sketch](https://SDeavours.github.io/4.1/)
 
 - Quinn Bruderer -- [documentation] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%20Animation), [sketch](https://quintinbruderer.github.io/hw Animation/sketch/)
+
+- Emily Griffin - [Blog Entry](https://github.com/egriffin2/egriffin2.github.io/tree/master/4.1.js) - [Sketch](https://egriffin2.github.io/4.1.js/)
