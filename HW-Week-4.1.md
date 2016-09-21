@@ -24,7 +24,7 @@ Add Your Homework
 *(Press the edit button to the top-right of this window. Press save page below this window when done)*
 
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
--	Haley Tatalovich - [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-2-2-animation) - [Sketch](HaleyTat.github.io/hw-2-2-animation/)
+-	Haley Tatalovich - [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-2-2-animation) - [Sketch](https://HaleyTat.github.io/hw-2-2-animation)
 - Kayla Robertson - [Blog Entry](https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/week3) - [Sketch](https://kaylarobertson3.github.io/week3/)
 -	Ian McKay - [Blog Entry](https://github.com/ISmckay/ISmckay.github.io/tree/master/homework-4-1) - [Sketch](https://ismckay.github.io/homework-4-1/)
 - Josh Kornish - [Blog Entry](https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw4-1_randomsketch) - [Sketch](https://tufaclimbing.github.io/hw4-1_randomsketch/)
