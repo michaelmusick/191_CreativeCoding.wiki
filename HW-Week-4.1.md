@@ -33,3 +33,4 @@ Add Your Homework
 - Katherine Ayers - [Blog Entry] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-4-1/stars) [Sketch] (https://ghostmoth.github.io/HW-4-1/stars/)
 -	Abby Beno- [Blog Entry](https://github.com/abbybeno/abbybeno.github.io/tree/master/HW41/Homework) - [Sketch](https://abbybeno.github.io/HW41/Homework/)
 - Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/4.1) - [Sketch](https://SDeavours.github.io/4.1/)
+*Quinn Bruderer -- [documentation] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%20Animation), [sketch](https://quintinbruderer.github.io/hw Animation/sketch/)
