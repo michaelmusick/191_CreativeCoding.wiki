@@ -60,5 +60,3 @@ _(Press the edit button to the top-right of this window. Press save page below t
 * Justin Reichert -- [documentation](https://github.com/absenteer/absenteer.github.io/tree/master/191/Reichert_Week_02), [sketch](https://absenteer.github.io/Reichert_Week_02/)
 
 * Jude MacDonald -- [documentation](https://github.com/SuperMafia/supermafia.github.io), [sketch](https://supermafia.github.io/191-p5/Pac-Man/)
-
-*Quinn Bruderer -- [documentation]https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%20Animation), [sketch](https://quintinbruderer.github.io/hw Animation/sketch/)
