@@ -30,3 +30,4 @@ Add Your Homework
 - Josh Kornish - [Blog Entry](https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw4-1_randomsketch) - [Sketch](https://tufaclimbing.github.io/hw4-1_randomsketch/)
 - Sierra Shaw - [Blog Entry] (https://github.com/MistaSierra/MistaSierra.github.io/tree/master/HW-3-1) [Sketch] (https://mistasierra.github.io/HW-3-1/)
 - Jude MacDonald - [Here's the Blog Entry!] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Randomized%20Balls) [And here comes the Sketch!] (https://supermafia.github.io/191-p5/Randomized%20Balls/)
+- Katherine Ayers - [Blog Entry] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-4-1/stars) [Sketch] (https://ghostmoth.github.io/HW-4-1/stars/)
