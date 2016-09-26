@@ -28,4 +28,4 @@ Add Your Homework
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
 - Kayla Robertson [Blog Entry] (https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/week4.2) - [Sketch] (https://kaylarobertson3.github.io/week4.2/)
 -	Ian McKay - [Blog Entry](https://github.com/ISmckay/ISmckay.github.io/tree/master/homework_4-2) - [Sketch](https://ISmckay.github.io/homework_4-2/)
-- Katherine Ayers [Blog Entry](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-4-2/Hotair%20balloom0 - [Sketch](ghostmoth.github.io/HW-4-2/Hotair balloom/)
+- Katherine Ayers [Blog Entry] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-4-2/Hotair%20balloom0 - [Sketch] (ghostmoth.github.io/HW-4-2/Hotair balloom/)
