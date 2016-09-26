@@ -26,3 +26,4 @@ Add Your Homework
 *(Press the edit button to the top-right of this window. Press save page below this window when done)*
 
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
+- Kayla Robertson [Blog Entry] (https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/week4.2) - [Sketch] (https://kaylarobertson3.github.io/week4.2/)
