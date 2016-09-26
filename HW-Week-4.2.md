@@ -31,5 +31,5 @@ Add Your Homework
 - Katherine Ayers [Blog Entry](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-4-2) - [Sketch](ghostmoth.github.io/HW-4-2/Hotair balloom/)
 - Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/4.2) - [Sketch](https://SDeavours.github.io/4.2/)
 - Emily Griffin- [Blog Entry](https://github.com/egriffin2/egriffin2.github.io/tree/master/4.2) - [Sketch](https://egriffin2.github.io/4.2/)
-- Abby Beno- [Blog Entry]() - [Sketch](https://abbybeno.github.io/HW42/Code/)
+- Abby Beno- [Blog Entry](https://github.com/abbybeno/abbybeno.github.io/tree/master/HW42/Code) - [Sketch](https://abbybeno.github.io/HW42/Code/)
 - Jude MacDonald- [Here's the late Blog Entry](https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Maze-Game%20Lv%201) - [As well as the late Sketch](https://supermafia.github.io/191-p5/Maze-Game%20Lv%201/)
