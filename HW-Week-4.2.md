@@ -35,3 +35,4 @@ Add Your Homework
 - Jude MacDonald- [Here's the late Blog Entry](https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Maze-Game%20Lv%201) - [As well as the late Sketch](https://supermafia.github.io/191-p5/Maze-Game%20Lv%201/)
 - Josh Kornish [Blog Entry] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch_4.2) - [Sketch] (https://tufaclimbing.github.io/sketch_4.2/)
 - Quinn Bruderererererererererer [Blog Entries] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%204-2/) - [Sketch] (https://quintinbruderer.github.io/hw%204-2/progress5)
+- Haley Tatalovich [Blog Entry] (https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-3) - [Sketch] (https://HaleyTat.github.io/hw-3)
