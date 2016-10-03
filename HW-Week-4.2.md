@@ -36,3 +36,4 @@ Add Your Homework
 - Josh Kornish [Blog Entry] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/sketch_4.2) - [Sketch] (https://tufaclimbing.github.io/sketch_4.2/)
 - Quinn Bruderererererererererer [Blog Entries] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%204-2/) - [Sketch] (https://quintinbruderer.github.io/hw%204-2/progress5)
 - Haley Tatalovich [Blog Entry] (https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-3) - [Sketch] (https://HaleyTat.github.io/hw-3)
+- Sierra Shaw [Blog Entry] (https://github.com/MistaSierra/MistaSierra.github.io/tree/master/HW-4-1) - [Sketch] (https://mistasierra.github.io/HW-4-1/)
