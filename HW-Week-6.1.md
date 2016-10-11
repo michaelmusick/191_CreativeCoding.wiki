@@ -44,4 +44,4 @@ _The Final version will be due by Mon, Oct 10th_
 -
 
 #### Add your homework here
--  Quinn Bruderer [Sketch Pressed Limited] (quintinbruderer.github.io/hw 6-1/BallLimitedPressed/) [Sketch Held Overload] (quintinbruderer.github.io/hw 6-1/BallOverloadHeld/) [Entries] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%206-1)
+-  Quinn Bruderer [Sketch Pressed Limited] (https://quintinbruderer.github.io/hw 6-1/BallLimitedPressed/) - [Sketch Held Overload] (https://quintinbruderer.github.io/hw 6-1/BallOverloadHeld/) - [Entries] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%206-1)
