@@ -49,3 +49,4 @@ _The Final version will be due by Wed, Oct 12th_
 -  Ian McKay [Blog Entry] (https://github.com/ISmckay/ISmckay.github.io/tree/master/homework_6-1) - [Sketch] (https://ismckay.github.io/homework_6-1/)
 -  Emily Griffin [README Description] (https://github.com/egriffin2/egriffin2.github.io/tree/master/6.1) - [Sketch] (https://egriffin2.github.io/6.1/)
 -  Abby Beno [Blog Entry] (https://github.com/abbybeno/abbybeno.github.io/tree/master/HW61) - [Sketch] (https://abbybeno.github.io/HW61/)
+- Kayla Robertson [Sketch] (https://kaylarobertson3.github.io/week6/)
