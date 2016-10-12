@@ -1,6 +1,9 @@
 # Homework, Week 7.2 -- Object Awareness 
 _The Final version will be due by Wed, Oct 19th_
 
+Choose one of the following two HW specifications
+
+### PacMan
 1. Create a PacMan class. 
 	- [ ] This class should be capable of drawing a PacMan whose mouth and eyes point in the correct direction that it is traveling.
 	- [ ] This PacMan can only travel in straight lines according to the compass rose (ie. North, South, East, West).
@@ -15,6 +18,8 @@ _The Final version will be due by Wed, Oct 19th_
 	- [ ] The food objects should cover a grid of the entire sketch canvas
 	- [ ] Once a PacMan crosses over a food object, it should disappear
 
+### Astroid Shooters
+*Specifications Coming Soon*
 
 #### Questions
 - 
