@@ -48,3 +48,4 @@ _The Final version will be due by Mon, Oct 10th_
 - Jude MacDonald [Diamonds Shattered and Scattered] (supermafia.github.io/191-p5/Class Objects/) - [ReadMe Reports] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Class%20Objects)
 -  Ian McKay [Blog Entry] (https://github.com/ISmckay/ISmckay.github.io/tree/master/homework_6-1) - [Sketch] (https://ismckay.github.io/homework_6-1/)
 -  Emily Griffin [README Description] (https://github.com/egriffin2/egriffin2.github.io/tree/master/6.1) - [Sketch] (https://egriffin2.github.io/6.1/)
+-  Abby Beno [Blog Entry] (https://github.com/abbybeno/abbybeno.github.io/tree/master/HW61) - [Sketch] (https://abbybeno.github.io/HW61/)
