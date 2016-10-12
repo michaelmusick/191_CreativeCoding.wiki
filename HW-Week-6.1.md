@@ -50,3 +50,4 @@ _The Final version will be due by Wed, Oct 12th_
 -  Emily Griffin [README Description] (https://github.com/egriffin2/egriffin2.github.io/tree/master/6.1) - [Sketch] (https://egriffin2.github.io/6.1/)
 -  Abby Beno [Blog Entry] (https://github.com/abbybeno/abbybeno.github.io/tree/master/HW61) - [Sketch] (https://abbybeno.github.io/HW61/)
 - Kayla Robertson [Sketch] (https://kaylarobertson3.github.io/week6/)
+- Sierra shaw [Sketch] (https://mistasierra.github.io/HW-6-1/)[Blog Entry] (https://github.com/MistaSierra/MistaSierra.github.io/tree/master/HW-6-1)
