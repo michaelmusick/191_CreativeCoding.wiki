@@ -46,3 +46,4 @@ _The Final version will be due by Mon, Oct 10th_
 #### Add your homework here
 -  Quinn Bruderer [Sketch Pressed Limited] (https://quintinbruderer.github.io/hw 6-1/BallLimitedPressed/) - [Sketch Held Overload] (https://quintinbruderer.github.io/hw 6-1/BallOverloadHeld/) - [Entries] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/hw%206-1)
 - Jude MacDonald [Diamonds Shattered and Scattered] (supermafia.github.io/191-p5/Class Objects/) - [ReadMe Reports] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Class%20Objects)
+-  Ian McKay [Homework] (ISmckay.github.io/homework_6-1/) - [Blog Entry] (https://github.com/ISmckay/ISmckay.github.io/tree/master/homework_6-1)
