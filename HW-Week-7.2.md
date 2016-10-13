@@ -18,11 +18,11 @@ Choose one of the following two HW specifications
 	- [ ] The food objects should cover a grid of the entire sketch canvas
 	- [ ] Once a PacMan crosses over a food object, it should disappear
 
-### Astroid Shooters
-*Specifications Coming Soon*
+### Michaels Example
+[Here is my example Sketch of what this might look like](https://michaelmusick.github.io/p5_playin/auto_pacman/)
 
 #### Questions
-- 
+
 
 #### Add your homework here
 - 
