@@ -25,4 +25,3 @@ Choose one of the following two HW specifications
 
 
 #### Add your homework here
-- Kayla Robertson [Sketch](https://kaylarobertson3.github.io/week7/) [Blog entry](https://kaylarobertson3.github.io/week7/)
