@@ -35,3 +35,4 @@ Choose one of the following two HW specifications
 - Jude MacDonald (attempt)- [Blog Entry}(https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Pac-Man%20Collision) [Sketch that I've attempted] (supermafia.github.io/191-p5/Pac-Man Collision/)
 - Abby Beno- [Blog Entry](https://github.com/abbybeno/abbybeno.github.io/tree/master/HW72) - [Sketch](https://abbybeno.github.io/HW72/)
 - Katherine AYers- [Blog Entry](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/official%20pacman) - [Sketch](https://ghostmoth.github.io/official%20pacman/)
+- Kayla Robertson - [Sketch] (https://kaylarobertson3.github.io/week7/) [Blog Entry] 
