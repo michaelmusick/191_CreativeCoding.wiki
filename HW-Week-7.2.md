@@ -31,3 +31,4 @@ Choose one of the following two HW specifications
 - Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/7.2) - [Sketch](https://SDeavours.github.io/7.2/)
 - Emily Griffin- [Blog Entry](https://github.com/egriffin2/egriffin2.github.io/tree/master/7.1) - [Sketch](https://egriffin2.github.io/7.1/)
 - Ian McKay- [Blog Entry](https://github.com/ISmckay/ISmckay.github.io/tree/master/homework_7-2) - [Sketch](https://ISmckay.github.io/homework_7-2/)
+- Jude MacDonald (attempt)- [Blog Entry}(https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Pac-Man%20Collision) [Sketch that I've attempted] (supermafia.github.io/191-p5/Pac-Man Collision/)
