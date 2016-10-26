@@ -26,5 +26,4 @@ Choose one of the following two HW specifications
 
 #### Add your homework here
 
-Haley Tatalovich HW: Blog Entry:(https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-6) & Sketch:(HaleyTat.github.io/hw-6)
 - Haley Tatalovich- [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-6) - [Sketch](https://haleytat.github.io/hw-6/)
