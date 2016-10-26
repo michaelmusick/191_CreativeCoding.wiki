@@ -27,3 +27,4 @@ Choose one of the following two HW specifications
 #### Add your homework here
 
 - Haley Tatalovich- [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-6) - [Sketch](https://haleytat.github.io/hw-6/)
+- Sierra Shaw (i tried) [Blog Entry] (https://github.com/MistaSierra/MistaSierra.github.io/blob/master/HW-7-2/README.js) - [Sketch] (https://mistasierra.github.io/HW-7-2/)
