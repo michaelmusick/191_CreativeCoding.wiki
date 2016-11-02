@@ -24,3 +24,6 @@ These links can be to the artists homepage, their youtube or other media page, o
 * Emily Griffin
     * [Nicholas Rouguex] (http://www.c82.net/work/?id=354#notes)
     * [Flowing Data - Galaxy of Cover Songs] (https://flowingdata.com/2016/02/08/galaxy-of-cover-songs/)
+* Ian McKay
+    - [eCLOUD](https://vimeo.com/15108251)
+    - [Senseimage: Interactive Tactile Surface](https://vimeo.com/133045710)
