@@ -21,3 +21,6 @@ These links can be to the artists homepage, their youtube or other media page, o
 * Abby Beno
     * [Glenn Marshall] (https://vimeo.com/2027825)
     * [Robert Hodgin] (https://vimeo.com/615344)
+* Emily Griffin
+    * [Nicholas Rouguex] (https://flowingdata.com/2016/10/05/classical-music-visualized/)
+    * [Flowing Data - Galaxy of Cover Songs] (https://flowingdata.com/2016/02/08/galaxy-of-cover-songs/)
