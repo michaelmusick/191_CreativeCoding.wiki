@@ -10,3 +10,4 @@ Q: [CAMILLE UTTERBACK] (http://camilleutterback.com/category/projects/)
 
 * Katherine Ayers [Adam Ferriss: Seeds] (https://adamferriss.com/seeds/)
 [Raven Kwok] (http://ravenkwok.com/)
+* Jude MacDonald [Everything you need to know about my choices as inspiration (as well as errors in the JSON/API coding project) is in here.] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/JSON)
