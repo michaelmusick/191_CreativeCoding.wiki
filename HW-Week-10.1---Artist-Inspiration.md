@@ -1,13 +1,19 @@
-# Artist Inspiration
+# 2 Influential Artists that may dictate the direction of your final project
 
-Please submit two links to artists or specific works that you are finding inspiring in contemplating your final project!
+Please provide links to two artists that you have found working in creative technology. These should be artists that are influencing your thinking and direction for the final project.
+
+These links can be to the artists homepage, their youtube or other media page, or (and even better) to a specific work by the artist.
 
 # Links
+- Michael Musick
+    - [Eden: An evolutionary Sonic Ecosystem - Jon McCormack](https://vimeo.com/11032248)
+    - [Tristan Perich - Microtonal Wall at Interaccess - Walkthrough](https://vimeo.com/45225412)
+- Q
+    - [CAMILLE UTTERBACK] (http://camilleutterback.com/category/projects/)
+    - [William Ngan: Pond] (http://processing.org/exhibition/works/pond/index_link.html)
 
-Q: [CAMILLE UTTERBACK] (http://camilleutterback.com/category/projects/)
-
- [William Ngan: Pond] (http://processing.org/exhibition/works/pond/index_link.html)
-
-* Katherine Ayers [Adam Ferriss: Seeds] (https://adamferriss.com/seeds/)
-[Raven Kwok] (http://ravenkwok.com/)
-* Jude MacDonald [Everything you need to know about my choices as inspiration (as well as errors in the JSON/API coding project) is in here.] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/JSON)
+* Katherine Ayers
+    * [Adam Ferriss: Seeds] (https://adamferriss.com/seeds/)
+    * [Raven Kwok] (http://ravenkwok.com/)
+* Jude MacDonald
+    * [Everything you need to know about my choices as inspiration (as well as errors in the JSON/API coding project) is in here.] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/JSON)
