@@ -16,4 +16,4 @@ The sketch should display something interesting about this data. The goals for t
 - Name [link](#)
 
 Quinn Bruderer [Should automatically update drawing] (https://quintinbruderer.github.io/hw%2010-1/jsoooooons/) 
-*lost timer in home transition. Will aim to create button or "random". 
+*lost timer in home transition. Will aim to create button or "random" film. Currently should be Enders Game or Sausage Party 
