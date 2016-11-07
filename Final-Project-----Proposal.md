@@ -15,6 +15,7 @@ For the proposal, you should include the following:
 * Your submission should include links to similar types of work, that may serve as a reference. 
 * Your submission, should break-down the sub-problems you expect to have to solve for this artwork. 
 * Your submission should include a proposed work-schedule. And for group projects, this should also include a proposed break-down of responsibilities. 
+* You might also include any questions, or concerns you have about this project idea. These can then be addressed by the class on Monday.
 
 ## Project Proposal Submissions
 - Name [link](#)
