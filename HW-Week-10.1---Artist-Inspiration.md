@@ -30,5 +30,7 @@ These links can be to the artists homepage, their youtube or other media page, o
 * Kayla Robertson
 - [John Farebaugh] (http://jfire.io/animations/)
 -[Visual Cinnamon] (http://www.visualcinnamon.com/portfolio/urbanization)
+*Sierra Shaw
+
 
 
