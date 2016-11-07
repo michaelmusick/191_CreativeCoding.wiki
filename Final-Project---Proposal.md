@@ -1,0 +1,20 @@
+# Final Project - Proposal
+_Due Monday, November 14th, 2016. In class_
+
+
+Your final project is completely up to you. You can create a generative art work that is static or dynamic. You can create a game, such as a side scroller, or other mobile type game. You can create an interactive video/auido piece. You can, create..........
+
+Your final project, should be on par, if not more developed than pacman, as an example. 
+
+You are welcome to work individually, or in groups, up to three people. For group final projects, the workload should represent the increased number of people. 
+
+For the proposal, you should include the following:
+* A readme.md describing the proposed project. 
+* Within this document, you should describe in detail, what you currently _think_ this project might ultimately end up being. 
+* You should include screenshots, example images, or mock-up sketches, that show elements of the project. 
+* Your submission should include links to similar types of work, that may serve as a reference. 
+* Your submission, should break-down the sub-problems you expect to have to solve for this artwork. 
+* Your submission should include a proposed work-schedule. And for group projects, this should also include a proposed break-down of responsibilities. 
+
+## Project Proposal Submissions
+- Name [link](#)
