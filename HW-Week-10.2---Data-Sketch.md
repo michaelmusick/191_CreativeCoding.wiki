@@ -20,4 +20,4 @@ Quinn Bruderer [Should automatically update drawing] (https://quintinbruderer.gi
 
 * Emily Griffin - [Sketch that isn't working for some reason] (https://egriffin2.github.io/10.2/) [ReadMe] (https://github.com/egriffin2/egriffin2.github.io/tree/master/10.2)
 - Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/10.2) - [Sketch](https://SDeavours.github.io/10.2/)
-* Abby Beno - [Sketch] (https://abbybeno.github.io/HW102/) [Blog Entry] (https://github.com/abbybeno/abbybeno.github.io/tree/master/HW102) [Sketch] (file:///Users/abbybeno/Documents/191/abbybeno.github.io/HW102/index.html)
+* Abby Beno - [Sketch] (https://abbybeno.github.io/HW102/) [Blog Entry] (https://github.com/abbybeno/abbybeno.github.io/tree/master/HW102) 
