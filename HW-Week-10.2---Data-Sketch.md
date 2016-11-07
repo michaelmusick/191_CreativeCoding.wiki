@@ -19,3 +19,4 @@ Quinn Bruderer [Should automatically update drawing] (https://quintinbruderer.gi
 *lost timer in home transition. Will aim to create button or "random" film. Currently should be Enders Game or Sausage Party * Got button on creating stuff, but even with random it currently only duplicates the poster and the first line of info.
 
 * Emily Griffin - [Sketch that isn't working for some reason] (https://egriffin2.github.io/10.2/) [ReadMe] (https://github.com/egriffin2/egriffin2.github.io/tree/master/10.2)
+- Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/10.2) - [Sketch](https://SDeavours.github.io/10.2/)
