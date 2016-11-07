@@ -17,3 +17,5 @@ The sketch should display something interesting about this data. The goals for t
 
 Quinn Bruderer [Should automatically update drawing] (https://quintinbruderer.github.io/hw%2010-1/jsoooooons/) 
 *lost timer in home transition. Will aim to create button or "random" film. Currently should be Enders Game or Sausage Party * Got button on creating stuff, but even with random it currently only duplicates the poster and the first line of info.
+
+* Emily Griffin - [Sketch that isn't working for some reason] (https://egriffin2.github.io/10.2/) [ReadMe] (https://github.com/egriffin2/egriffin2.github.io/tree/master/10.2)
