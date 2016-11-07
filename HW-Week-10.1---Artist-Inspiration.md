@@ -27,3 +27,8 @@ These links can be to the artists homepage, their youtube or other media page, o
 * Ian McKay
     - [eCLOUD](https://vimeo.com/15108251)
     - [Senseimage: Interactive Tactile Surface](https://vimeo.com/133045710)
+* Kayla Robertson
+- [John Farebaugh] (http://jfire.io/animations/)
+-[Visual Cinnamon] (http://www.visualcinnamon.com/portfolio/urbanization)
+
+
