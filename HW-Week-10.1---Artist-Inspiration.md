@@ -31,8 +31,8 @@ These links can be to the artists homepage, their youtube or other media page, o
 - [John Farebaugh] (http://jfire.io/animations/)
 -[Visual Cinnamon] (http://www.visualcinnamon.com/portfolio/urbanization)
 * Sierra Shaw 
-- [Richard Taylor] (https://en.wikipedia.org/wiki/Richard_Taylor_(filmmaker))
-- [
+    - [Richard Taylor] (https://en.wikipedia.org/wiki/Richard_Taylor_(filmmaker))
+    - [YiWen Lin & Bertrand Carrara] (https://devart.withgoogle.com/#/project/17570645)
 
 
 
