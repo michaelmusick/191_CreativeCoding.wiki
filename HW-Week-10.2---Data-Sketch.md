@@ -23,5 +23,5 @@ Quinn Bruderer [Should automatically update drawing] (https://quintinbruderer.gi
 * Abby Beno - [Sketch] (https://abbybeno.github.io/HW102/) [Blog Entry] (https://github.com/abbybeno/abbybeno.github.io/tree/master/HW102) 
 * Jude MacDonald - [Sketch] (https://supermafia.github.io/191-p5/JSON/) [Blog Entry] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/JSON)
 * Kayla Robertson [sketch](https://kaylarobertson3.github.io/MissoulaWeather/)
-
-*Katherine Ayers [sketch](ghostmoth.github.io/HW-10/HW-10/) [Blog Entry] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-10/HW-10)
+*Katherine Ayers [sketch](ghostmoth.github.io/HW-10/HW-10/
+) [Blog Entry] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/HW-10/HW-10)
