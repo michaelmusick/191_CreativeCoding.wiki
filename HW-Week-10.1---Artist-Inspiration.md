@@ -35,8 +35,8 @@ These links can be to the artists homepage, their youtube or other media page, o
     - [YiWen Lin & Bertrand Carrara] (https://devart.withgoogle.com/#/project/17570645)
 
 *Stone Deavours
--[Dan Hett] (https://vimeo.com/190071294)
--[Roger Johansson] (https://www.dirtytriangles.com/)
+    - [Dan Hett] (https://vimeo.com/190071294)
+    - [Roger Johansson] (https://www.dirtytriangles.com/)
 
 
 
