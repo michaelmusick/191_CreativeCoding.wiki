@@ -23,3 +23,4 @@ For the proposal, you should include the following:
 * Stone [Final Project Proposal] (https://github.com/SDeavours/SDeavours.github.io/blob/master/Final%20Project/README.md)
 * Kayla Robertson [Final Project Proposal] (https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/FinalProjectProposal)
 * Emily [Final Project Prosposal] (https://github.com/egriffin2/egriffin2.github.io/tree/master/Final%20Project)
+* Jude [Final Project Proposal (Going for Game)] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5)
