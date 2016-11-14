@@ -19,3 +19,4 @@ For the proposal, you should include the following:
 
 ## Project Proposal Submissions
 - Name [link](#)
+* Katherine [Final Project Proposal](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/Final%20Project%20Propsal)
