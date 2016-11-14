@@ -27,3 +27,4 @@ For the proposal, you should include the following:
 * Jude [Final Project Proposal (Going for Game)] (https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5)
 * Sierra Shaw [Final Project Proposal] (https://github.com/MistaSierra/MistaSierra.github.io/tree/master/Final%20Project%20Proposal)
 * Abby Beno [Final Project Proposal] (https://github.com/abbybeno/abbybeno.github.io/tree/master/Proposal)
+* Haley Tatalovich [Final Project Proposal] (https://github.com/HaleyTat/HaleyTat.github.io/tree/master/final-project-proposal)
