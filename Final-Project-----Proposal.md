@@ -21,3 +21,4 @@ For the proposal, you should include the following:
 - Name [link](#)
 * Katherine [Final Project Proposal](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/Final%20Project%20Propsal)
 * Stone [Final Project Proposal] (https://github.com/SDeavours/SDeavours.github.io/blob/master/Final%20Project/README.md)
+* Kayla Robertson [Final Project Proposal] (https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/FinalProjectProposal)
