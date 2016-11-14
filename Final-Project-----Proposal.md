@@ -20,7 +20,7 @@ For the proposal, you should include the following:
 ## Project Proposal Submissions
 - Name [link](#)
 * Katherine [Final Project Proposal](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/Final%20Project%20Propsal)
-* Quinn - [Final Project] (quintinbruderer.github.io/finalReadMe.md). or in [browser] (https://github.com/quintinbruderer/quintinbruderer.github.io/blob/master/finalReadMe.md)
+* Quinn - Final Project [FlappyBird/Pokemon GSC] ((https://github.com/quintinbruderer/quintinbruderer.github.io/blob/master/finalReadMe.md) 
 * Stone [Final Project Proposal] (https://github.com/SDeavours/SDeavours.github.io/blob/master/Final%20Project/README.md)
 * Kayla Robertson [Final Project Proposal] (https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/FinalProjectProposal)
 * Emily [Final Project Prosposal] (https://github.com/egriffin2/egriffin2.github.io/tree/master/Final%20Project)
