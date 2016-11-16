@@ -1,7 +1,7 @@
 # Creative Coding 1 - Exam Study Guide
 
 ## Terminology
-You are responsible for the following terminology. This means you should be capable of discussing these terms, how they relate to computer science and creative coding, and how they are accomplished/utilized within p5.js.
+You are responsible for the following terminology. This means you should be capable of discussing these terms, how they relate to computer science and creative coding, and how they are accomplished/utilized within p5.js. Questions may ask you to describe these terms, or discuss their relation to other terms. Questions may also ask you to solve problems or write code examples demonstrating your comprehension of how these terms are used and implemented. 
 
 - Variable
 	- *Possible questions:*
@@ -80,13 +80,13 @@ You are responsible for the following terminology. This means you should be capa
 	- !true
 	- !false
 - Relational Operators
-	- <
-	- >
-	- <=
-	- >=
-	- ==
-	- ===
-	- !=
+	- `<`
+	- `>`
+	- `<=`
+	- `>=`
+	- `==`
+	- `===`
+	- `!=`
 - Data
 	- JSON
 		- How can we use a JSON?
