@@ -11,3 +11,4 @@
 
 ## Submissions
 * Your Name [link to directory and readme.md](#)
+* Emily Griffin - [ReadMe](https://github.com/egriffin2/egriffin2.github.io/tree/master/TheRealThing) - [Sketch](https://egriffin2.github.io/TheRealThing/)
