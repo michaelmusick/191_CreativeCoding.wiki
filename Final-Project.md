@@ -14,3 +14,4 @@
 * Emily Griffin - [ReadMe](https://github.com/egriffin2/egriffin2.github.io/tree/master/TheRealThing) - [Sketch](https://egriffin2.github.io/TheRealThing/)
 * Abby Beno - [ReadMe](https://github.com/abbybeno/abbybeno.github.io/tree/master/Final) - [Sketch](https://www.youtube.com/watch?v=tAmucnU7oiE)
 * Ian McKay - [ReadMe](https://github.com/ISmckay/ISmckay.github.io/tree/master/final_project) - [Sketch](https://ISmckay.github.io/final_project/)
+* Katherine Ayers - [ReadMe](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/final-coding-project) - [Sketch] (ghostmoth.github.io/final-coding-project/)
