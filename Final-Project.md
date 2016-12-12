@@ -18,5 +18,5 @@
 * Haley Tatalovich - [ReadMe](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/finalproject) - [Sketch] (https://HaleyTat.github.io/finalproject)
 * Jude MacDonald - [ReadMe](https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Final%20Project) - [Sketch](https://supermafia.github.io/191-p5/Final%20Project/)
 * Sierra Shaw - [ReadMe] (https://github.com/MistaSierra/MistaSierra.github.io/blob/master/Final%20Project/README.md) - [Sketch] (https://mistasierra.github.io/Final%20Project/)
-* Kayla Robertson - [ReadMe] (https://github.com/kaylarobertson3/kaylarobertson3.github.io/tree/master/FinalProject) - [Sketch] (https://kaylarobertson3.github.io/)
+* Kayla Robertson - [ReadMe] (https://github.com/kaylarobertson3/191_Final) - [Sketch] (https://kaylarobertson3.github.io/191_Final)
 * Quinn Bruderer - [ReadMe] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/Final%20Project/Pidgeys%20Adventures)- [Weblink] (https://quintinbruderer.github.io/Final%20Project/Pidgeys%20Adventures/)
