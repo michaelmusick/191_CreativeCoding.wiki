@@ -17,3 +17,4 @@
 * Katherine Ayers - [ReadMe](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/final-coding-project) - [Sketch] (https://ghostmoth.github.io/final-coding-project/)
 * Haley Tatalovich - [ReadMe](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/finalproject) - [Sketch] (https://HaleyTat.github.io/finalproject)
 * Jude MacDonald - [ReadMe](https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Final%20Project) - [Sketch](https://supermafia.github.io/191-p5/Final%20Project/)
+*Quinn Bruderer - [ReadMe] (https://github.com/quintinbruderer/quintinbruderer.github.io/tree/master/Final%20Project/Pidgeys%20Adventures)- [Weblink] (https://quintinbruderer.github.io/Final%20Project/Pidgeys%20Adventures/)
