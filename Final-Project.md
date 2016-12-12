@@ -7,3 +7,7 @@
 * A PDF paper, describing the build process, similar work, problems, solutions, discoveries, and future directions. 
     * This paper should include images, code snippets, etc, when relevant. 
 * A readme, like we have always done, serving as an abstract-like overview of your project; including your paper and video. 
+
+
+## Submissions
+* Your Name [link to directory and readme.md](#)
