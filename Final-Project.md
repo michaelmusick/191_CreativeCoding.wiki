@@ -16,3 +16,4 @@
 * Ian McKay - [ReadMe](https://github.com/ISmckay/ISmckay.github.io/tree/master/final_project) - [Sketch](https://ISmckay.github.io/final_project/)
 * Katherine Ayers - [ReadMe](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/final-coding-project) - [Sketch] (https://ghostmoth.github.io/final-coding-project/)
 * Haley Tatalovich - [ReadMe](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/finalproject) - [Sketch] (https://HaleyTat.github.io/finalproject)
+* Jude MacDonald - [ReadMe](https://github.com/SuperMafia/supermafia.github.io/tree/master/191-p5/Final%20Project) - [Sketch](https://supermafia.github.io/191-p5/Final%20Project/)
