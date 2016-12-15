@@ -26,7 +26,7 @@ Choose one of the following two HW specifications
 
 #### Add your homework here
 
-- Haley Tatalovich- [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/hw-6) - [Sketch](https://haleytat.github.io/hw-6/)
+- Haley Tatalovich- [Blog Entry](https://github.com/HaleyTat/HaleyTat.github.io/tree/master/Pacman) - [Sketch](https://HaleyTat.github.io/Pacman)
 - Sierra Shaw (i tried) [Blog Entry] (https://github.com/MistaSierra/MistaSierra.github.io/blob/master/HW-7-2/README.js) - [Sketch] (https://mistasierra.github.io/HW-7-2/)
 - Quinn Bruderer [Blog link here later] (break urlz) - [Current Sketch] (https://quintinbruderer.github.io/hw 7-1/pacmanStartTimer/)
 - Stone Deavours- [Blog Entry](https://github.com/SDeavours/SDeavours.github.io/tree/master/7.2) - [Sketch](https://SDeavours.github.io/7.2/)
